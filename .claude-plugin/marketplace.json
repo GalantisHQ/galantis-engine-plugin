@@ -1,0 +1,15 @@
+{
+  "name": "galantis",
+  "description": "The plugin of Galantis Engine",
+  "owner": {
+    "name": "Galantis",
+    "email": "support@galantis.com"
+  },
+  "plugins": [
+    {
+      "name": "galantis",
+      "source": "./",
+      "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine."
+    }
+  ]
+}

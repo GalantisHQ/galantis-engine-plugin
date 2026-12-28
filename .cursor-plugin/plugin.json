@@ -1,0 +1,22 @@
+{
+  "name": "galantis",
+  "version": "1.0.0",
+  "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-send, galantis-sandbox and galantis-errors.",
+  "author": {
+    "name": "Galantis",
+    "email": "support@galantis.com"
+  },
+  "homepage": "https://www.galantis.com/engine",
+  "repository": "https://github.com/GalantisHQ/galantis-plugin",
+  "license": "MIT",
+  "keywords": [
+    "email",
+    "transactional-email",
+    "whatsapp",
+    "messaging",
+    "api",
+    "skills"
+  ],
+  "logo": "assets/icon.svg",
+  "skills": "./skills/"
+}
