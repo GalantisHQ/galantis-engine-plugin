@@ -89,8 +89,8 @@ await galantis.messages.send({
 
 The fields have the same names everywhere:
 
-- Python 3.10 or later: the package is `galantis` on PyPI, and the call `galantis.messages.send(to=..., subject=..., text=...)`.
-- PHP 8.2 or later: the package is `galantis/galantis` on Packagist, and the call `$galantis->messages->send(['to' => ..., 'subject' => ..., 'text' => ...])`.
+- Python: send the same fields as JSON, as the last line of this list says. Do not install a package named `galantis` from PyPI: ours is not there yet.
+- PHP 8.2 or later: the package is `galantis/galantis`, from our repository at GitHub. Run `composer config repositories.galantis vcs https://github.com/GalantisHQ/galantis-engine-php`, then `composer require galantis/galantis`. The call is `$galantis->messages->send(['to' => ..., 'subject' => ..., 'text' => ...])`.
 - Any other language: the same fields as JSON in a `POST` to `https://api.engine.galantis.com/api/v1/messages`. https://www.galantis.com/engine/llms.txt shows the whole call, with its headers.
 
 ## The key
