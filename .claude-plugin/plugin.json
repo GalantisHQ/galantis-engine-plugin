@@ -8,7 +8,7 @@
     "url": "https://www.galantis.com/engine"
   },
   "homepage": "https://www.galantis.com/engine",
-  "repository": "https://github.com/GalantisHQ/galantis-plugin",
+  "repository": "https://github.com/GalantisHQ/galantis-engine-plugin",
   "license": "MIT",
   "keywords": [
     "email",

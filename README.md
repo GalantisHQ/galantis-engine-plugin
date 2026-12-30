@@ -1,4 +1,10 @@
+[![Galantis Engine for coding agents](https://raw.githubusercontent.com/GalantisHQ/galantis-engine-plugin/main/.github/cover.png)](https://www.galantis.com/engine)
+
 # Galantis Engine for coding agents
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-143cff)](LICENSE)
+
+[Set up with an agent](https://www.galantis.com/engine/messaging/guides/set-up-with-an-agent) · [Documentation](https://www.galantis.com/engine/docs) · [Get an API key](https://console.engine.galantis.com/sign-up)
 
 Three skills that teach your coding agent to work with [Galantis Engine](https://www.galantis.com/engine), one API for email and WhatsApp. Your agent writes the code that sends, tests it without reaching a person, and finds out why a message failed or was refused.
 
@@ -9,20 +15,20 @@ They work in Claude Code, Codex, Cursor, Gemini CLI and any other agent that rea
 In Claude Code, add this repository as a marketplace, then install the plugin:
 
 ```text
-/plugin marketplace add GalantisHQ/galantis-plugin
+/plugin marketplace add GalantisHQ/galantis-engine-plugin
 /plugin install galantis@galantis
 ```
 
 In Gemini CLI, install this repository as an extension:
 
 ```sh
-gemini extensions install https://github.com/GalantisHQ/galantis-plugin
+gemini extensions install https://github.com/GalantisHQ/galantis-engine-plugin
 ```
 
 In Codex, Cursor and any other agent that reads skills:
 
 ```sh
-npx skills add GalantisHQ/galantis-plugin
+npx skills add GalantisHQ/galantis-engine-plugin
 ```
 
 ## Ask it
@@ -58,8 +64,12 @@ Our [privacy policy](https://www.galantis.com/engine/legal/privacy-policy) and [
 - A message failed or was refused: paste the error or the answer, and ask what to do about it.
 - Anything else: [www.galantis.com/engine/contact](https://www.galantis.com/engine/contact) or support@galantis.com.
 
-Documentation: [Set up with an agent](https://www.galantis.com/engine/messaging/guides/set-up-with-an-agent).
+## Documentation and help
 
-## Licence
+- [Documentation](https://www.galantis.com/engine/docs) and [every error with its fix](https://www.galantis.com/engine/messaging/errors)
+- For AI assistants and coding agents: [llms.txt](https://www.galantis.com/engine/llms.txt). Every page of the documentation is also there as Markdown: add `.md` to its address
+- Questions: support@galantis.com, or [an issue on GitHub](https://github.com/GalantisHQ/galantis-engine-plugin/issues)
 
-MIT, see `LICENSE`.
+## License
+
+[MIT](LICENSE). Galantis is a trade name of DigiFist BV, Antwerp, Belgium.
