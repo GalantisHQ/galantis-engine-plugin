@@ -1,5 +1,5 @@
 {
-  "name": "galantis",
-  "version": "1.0.0",
-  "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-send, galantis-sandbox and galantis-errors."
+  "name": "galantis-engine",
+  "version": "1.0.1",
+  "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-engine-send, galantis-engine-sandbox and galantis-engine-errors."
 }

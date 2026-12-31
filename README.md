@@ -16,7 +16,7 @@ In Claude Code, add this repository as a marketplace, then install the plugin:
 
 ```text
 /plugin marketplace add GalantisHQ/galantis-engine-plugin
-/plugin install galantis@galantis
+/plugin install galantis-engine@galantis
 ```
 
 In Gemini CLI, install this repository as an extension:
@@ -34,7 +34,7 @@ npx skills add GalantisHQ/galantis-engine-plugin
 ## Ask it
 
 - "Write the code that emails a customer when an order is packed."
-- "Add a password reset email to this app with Galantis."
+- "Add a password reset email to this app with Galantis Engine."
 - "Write a test that sends an email and gets a bounce."
 - "This call throws validation_failed. What is wrong?"
 
@@ -46,9 +46,9 @@ To send to people, you need an account and an API key of [Galantis Engine](https
 
 ## The skills
 
-- `galantis-send`: the one call that sends, by email or on WhatsApp, and what a message to a real person needs beside it.
-- `galantis-sandbox`: recipients that stand for no person, so you can try a delivery, a bounce, a spam report and a refusal.
-- `galantis-errors`: how to read an error or a refusal, and what to do about each code.
+- `galantis-engine-send`: the one call that sends, by email or on WhatsApp, and what a message to a real person needs beside it.
+- `galantis-engine-sandbox`: recipients that stand for no person, so you can try a delivery, a bounce, a spam report and a refusal.
+- `galantis-engine-errors`: how to read an error or a refusal, and what to do about each code.
 
 ## What it runs, and what it sends
 

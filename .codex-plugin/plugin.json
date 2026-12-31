@@ -1,7 +1,7 @@
 {
-  "name": "galantis",
-  "version": "1.0.0",
-  "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-send, galantis-sandbox and galantis-errors.",
+  "name": "galantis-engine",
+  "version": "1.0.1",
+  "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-engine-send, galantis-engine-sandbox and galantis-engine-errors.",
   "author": {
     "name": "Galantis",
     "email": "support@galantis.com",
@@ -22,7 +22,7 @@
   "interface": {
     "displayName": "Galantis Engine",
     "shortDescription": "Send email and WhatsApp",
-    "longDescription": "Galantis Engine sends email and WhatsApp messages through one API. These three skills help you write the code: galantis-send for the call that sends, galantis-sandbox for tests that reach nobody, and galantis-errors for what to do about each error code.\n\nFor a first try you need no account and no key: the package answers for test recipients by itself. To send to people, you need a Galantis Engine account. To send email from your own address, you need a domain you can add DNS records to.",
+    "longDescription": "Galantis Engine sends email and WhatsApp messages through one API. These three skills help you write the code: galantis-engine-send for the call that sends, galantis-engine-sandbox for tests that reach nobody, and galantis-engine-errors for what to do about each error code.\n\nFor a first try you need no account and no key: the package answers for test recipients by itself. To send to people, you need a Galantis Engine account. To send email from your own address, you need a domain you can add DNS records to.",
     "developerName": "DigiFist BV",
     "category": "Developer Tools",
     "capabilities": [],
@@ -31,9 +31,9 @@
     "privacyPolicyURL": "https://www.galantis.com/engine/legal/privacy-policy",
     "termsOfServiceURL": "https://www.galantis.com/engine/legal/terms-of-service",
     "defaultPrompt": [
-      "Write the code that emails a customer when an order is packed, with Galantis.",
-      "Write a test that sends an email with Galantis and gets a bounce.",
-      "This call to Galantis throws validation_failed. What is wrong?"
+      "Write the code that emails a customer when an order is packed, with Galantis Engine.",
+      "Write a test that sends an email with Galantis Engine and gets a bounce.",
+      "This call to Galantis Engine throws validation_failed. What is wrong?"
     ],
     "brandColor": "#143CFF",
     "composerIcon": "./assets/icon.png",

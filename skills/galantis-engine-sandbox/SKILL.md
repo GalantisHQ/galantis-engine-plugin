@@ -1,5 +1,5 @@
 ---
-name: galantis-sandbox
+name: galantis-engine-sandbox
 description: Test email and WhatsApp sending with Galantis Engine without reaching a person. Use when the user asks to test an email or a message, to simulate a bounce or a failed delivery, to test the opt-out, or to write a test for sending. It names the test recipients and what a message to each one comes to.
 license: MIT
 ---

@@ -1,6 +1,6 @@
 ---
-name: galantis-send
-description: Send email or WhatsApp messages from code with Galantis Engine. Use when the user asks to send an email, a sign-in code, a password reset, an order update or a WhatsApp message, asks to add Galantis, or works in code that imports the package galantis. It gives the one call that sends, and what a real message needs beside it.
+name: galantis-engine-send
+description: Send email or WhatsApp messages from code with Galantis Engine. Use when the user asks to send an email, a sign-in code, a password reset, an order update or a WhatsApp message, asks to add Galantis Engine, or works in code that imports the package galantis. It gives the one call that sends, and what a real message needs beside it.
 license: MIT
 ---
 

@@ -1,6 +1,6 @@
 ---
-name: galantis-errors
-description: Find out why Galantis Engine failed or refused, and what to do about it. Use when a call to Galantis fails, when an email or message does not arrive, or when the user pastes a GalantisError or a code such as validation_failed, sending_domain_unverified or too_many_requests. It covers each code, and when not to send again.
+name: galantis-engine-errors
+description: Find out why Galantis Engine failed or refused, and what to do about it. Use when a call to Galantis Engine fails, when an email or message does not arrive, or when the user pastes a GalantisError or a code such as validation_failed, sending_domain_unverified or too_many_requests. It covers each code, and when not to send again.
 license: MIT
 ---
 
