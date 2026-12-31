@@ -54,6 +54,7 @@ To send to people, you need an account and an API key of [Galantis Engine](https
 
 - The plugin runs nothing on your machine: no hook, no script, no install.
 - It connects to nothing by itself, and it keeps nothing.
+- The skills hold all that your agent follows. They tell it to open no page, to install nothing by itself, and to read an error of the API out to you before it acts.
 - Your agent reads the skills and writes code that uses the package `galantis`. When you run that code with your own API key, it sends the message, with its recipient and its text, to `api.engine.galantis.com`.
 - The skills tell your agent to leave your API key alone: never to print it, never to write it in code and never to open the file it stands in.
 
@@ -67,7 +68,6 @@ Our [privacy policy](https://www.galantis.com/engine/legal/privacy-policy) and [
 ## Documentation and help
 
 - [Documentation](https://www.galantis.com/engine/docs) and [every error with its fix](https://www.galantis.com/engine/messaging/errors)
-- For AI assistants and coding agents: [llms.txt](https://www.galantis.com/engine/llms.txt). Every page of the documentation is also there as Markdown: add `.md` to its address
 - Questions: support@galantis.com, or [an issue on GitHub](https://github.com/GalantisHQ/galantis-engine-plugin/issues)
 
 ## License

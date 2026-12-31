@@ -1,9 +1,9 @@
 {
   "name": "galantis-engine",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-engine-send, galantis-engine-sandbox and galantis-engine-errors.",
   "author": {
-    "name": "Galantis",
+    "name": "Galantis Engine",
     "email": "support@galantis.com",
     "url": "https://www.galantis.com/engine"
   },

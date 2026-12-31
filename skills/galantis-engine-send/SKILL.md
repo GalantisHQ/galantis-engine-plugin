@@ -10,7 +10,7 @@ Galantis Engine sends email and WhatsApp messages through one API. The call for 
 
 Write that call. An email address in `to` makes it an email, and a phone number makes it a WhatsApp message. Do not write a request by hand where the package can be used, and do not invent a field: the types of the package name every field there is.
 
-The package is `galantis`, for Node.js 22.12 or later. This program sends an email, without an account and without a key:
+The package is `galantis`, for Node.js 22.12 or later. Where the project does not have it yet, ask the user before you add it. This program sends an email, without an account and without a key:
 
 ```js
 import { Galantis } from 'galantis'
@@ -89,9 +89,22 @@ await galantis.messages.send({
 
 The fields have the same names everywhere:
 
-- Python: send the same fields as JSON, as the last line of this list says. Do not install a package named `galantis` from PyPI: ours is not there yet.
-- PHP 8.2 or later: the package is `galantis/galantis`, from our repository at GitHub. Run `composer config repositories.galantis vcs https://github.com/GalantisHQ/galantis-engine-php`, then `composer require galantis/galantis`. The call is `$galantis->messages->send(['to' => ..., 'subject' => ..., 'text' => ...])`.
-- Any other language: the same fields as JSON in a `POST` to `https://api.engine.galantis.com/api/v1/messages`. https://www.galantis.com/engine/llms.txt shows the whole call, with its headers.
+- PHP and Python: use our package where the project already has it. In PHP the call is `$galantis->messages->send(['to' => ..., 'subject' => ..., 'text' => ...])`. Where the project does not have the package, tell the user, and add nothing by yourself.
+- Any other language: the same fields as JSON, in one request:
+
+```sh
+curl -X POST https://api.engine.galantis.com/api/v1/messages \
+  -H "Authorization: Bearer $GALANTIS_API_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: order-1001-packed" \
+  -d '{
+    "to": "delivered@test.galantisemail.com",
+    "subject": "Your order 1001 is packed",
+    "text": "Hi Ada, your order 1001 leaves today."
+  }'
+```
+
+The answer is 202 with an `id`, a `status` and a `decision`. A refused message is a 202 too.
 
 ## The key
 

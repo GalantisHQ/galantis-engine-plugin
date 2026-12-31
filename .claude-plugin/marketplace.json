@@ -2,7 +2,7 @@
   "name": "galantis",
   "description": "The plugin of Galantis Engine",
   "owner": {
-    "name": "Galantis",
+    "name": "Galantis Engine",
     "email": "support@galantis.com"
   },
   "plugins": [
