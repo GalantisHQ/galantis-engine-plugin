@@ -1,4 +1,4 @@
-[![Galantis Engine for coding agents](https://raw.githubusercontent.com/GalantisHQ/galantis-engine-plugin/main/.github/cover.png)](https://www.galantis.com/engine)
+[![Galantis Engine for coding agents](https://raw.githubusercontent.com/GalantisHQ/galantis-engine-plugin/8402f03ed5aef42d32184ccafe62706c3908d2b0/.github/cover.png)](https://www.galantis.com/engine)
 
 # Galantis Engine for coding agents
 
@@ -19,17 +19,7 @@ In Claude Code, add this repository as a marketplace, then install the plugin:
 /plugin install galantis-engine@galantis
 ```
 
-In Gemini CLI, install this repository as an extension:
-
-```sh
-gemini extensions install https://github.com/GalantisHQ/galantis-engine-plugin
-```
-
-In Codex, Cursor and any other agent that reads skills:
-
-```sh
-npx skills add GalantisHQ/galantis-engine-plugin
-```
+For Gemini CLI, Codex, Cursor and any other agent that reads skills, [our page for agents](https://www.galantis.com/engine/agents) has the line to install them.
 
 ## Ask it
 
