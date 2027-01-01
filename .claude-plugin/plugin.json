@@ -1,8 +1,8 @@
 {
   "name": "galantis-engine",
   "displayName": "Galantis Engine",
-  "version": "1.0.4",
-  "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-engine-send, galantis-engine-sandbox and galantis-engine-errors.",
+  "version": "1.0.5",
+  "description": "Add email and WhatsApp messages to an app with Galantis Engine: sign-up verification, password reset, sign-in codes and order updates. Also tests the messages without reaching a person, and explains an error of the API.",
   "author": {
     "name": "Galantis Engine",
     "url": "https://www.galantis.com/engine"
@@ -11,12 +11,20 @@
   "repository": "https://github.com/GalantisHQ/galantis-engine-plugin",
   "license": "MIT",
   "keywords": [
-    "email",
-    "transactional-email",
+    "transactional email",
+    "email api",
+    "send email",
+    "email verification",
+    "password reset",
+    "sign-in code",
+    "login code",
+    "otp",
+    "order confirmation",
     "whatsapp",
-    "messaging",
-    "api",
-    "skills"
+    "whatsapp api",
+    "mocksend",
+    "galantis",
+    "galantis engine"
   ],
   "documentationUrl": "https://www.galantis.com/engine/docs",
   "supportUrl": "https://www.galantis.com/engine/contact",

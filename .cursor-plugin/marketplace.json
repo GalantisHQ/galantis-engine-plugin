@@ -1,0 +1,17 @@
+{
+  "name": "galantis",
+  "owner": {
+    "name": "Galantis Engine",
+    "email": "support@galantis.com"
+  },
+  "metadata": {
+    "description": "The plugin of Galantis Engine"
+  },
+  "plugins": [
+    {
+      "name": "galantis-engine",
+      "source": "./",
+      "description": "Add email and WhatsApp messages to an app with Galantis Engine: sign-up verification, password reset, sign-in codes and order updates. Also tests the messages without reaching a person, and explains an error of the API."
+    }
+  ]
+}

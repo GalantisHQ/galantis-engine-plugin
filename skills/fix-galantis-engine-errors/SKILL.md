@@ -1,5 +1,5 @@
 ---
-name: galantis-engine-errors
+name: fix-galantis-engine-errors
 description: Find out why Galantis Engine failed or refused, and what to do about it. Use when a call to Galantis Engine fails, when an email or message does not arrive, or when the user pastes a GalantisError or a code such as validation_failed, sending_domain_unverified or too_many_requests. It covers each code, and when not to send again.
 license: MIT
 ---
@@ -33,7 +33,7 @@ try {
 3. Read `details`. Each one names the field in `pointer` and what it broke in `rule`.
 4. Branch on `code`, never on the message: its words can change.
 5. Where `docs_url` is not null, name it to the user: it is the page that explains the error. Do not open it yourself.
-6. When nothing else helps, name `requestId` to the user, who can give it to the support of Galantis.
+6. When nothing else helps, name `requestId` to the user, who can give it to the support of Galantis Engine.
 
 ## What to do about each code
 
@@ -45,7 +45,7 @@ What the steps call `Idempotency-Key`, `Retry-After` and `X-Request-Id` is `idem
 - `forbidden`: Read details for what stopped this. Use credentials that may do this, or ask a member who manages access.
 - `not_found`: Check the address and the id. Read the list first, and use an id it returns for this environment.
 - `method_not_allowed`: Use the method that the reference names for this address, such as GET to read and POST to create.
-- `conflict`: Read again what this request names, and see whether the change is already made. Then decide whether to send a new request.
+- `conflict`: Read again what this request names, and see whether the change is already made. Then decide whether to send a new request. With the rule `idempotency_key_reused`, the call changed: give it a new key.
 - `payload_too_large`: Send a smaller body: fewer items in one request, or a smaller file.
 - `too_many_requests`: Wait the number of seconds in Retry-After, then send the same request again. Without that header, wait a minute. The call may have arrived all the same. Where you gave no key, the package made one: make the call again within 24 hours, unchanged and with the `idempotencyKey` of this error, and it is carried out once.
 - `service_unavailable`: Wait the number of seconds in Retry-After, or a minute where that header is missing. Then send the same request again with the same Idempotency-Key. If you sent none, first check whether the request was carried out. The call may have arrived all the same. Where you gave no key, the package made one: make the call again within 24 hours, unchanged and with the `idempotencyKey` of this error, and it is carried out once.
