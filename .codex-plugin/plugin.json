@@ -1,6 +1,6 @@
 {
   "name": "galantis-engine",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Write, test and fix the code that sends email and WhatsApp messages with Galantis Engine. Three skills: galantis-engine-send, galantis-engine-sandbox and galantis-engine-errors.",
   "author": {
     "name": "Galantis Engine",
@@ -35,8 +35,6 @@
       "Write a test that sends an email with Galantis Engine and gets a bounce.",
       "This call to Galantis Engine throws validation_failed. What is wrong?"
     ],
-    "brandColor": "#143CFF",
-    "composerIcon": "./assets/icon.png",
-    "logo": "./assets/icon.png"
+    "brandColor": "#143CFF"
   }
 }

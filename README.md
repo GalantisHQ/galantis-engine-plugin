@@ -1,8 +1,4 @@
-[![Galantis Engine for coding agents](https://raw.githubusercontent.com/GalantisHQ/galantis-engine-plugin/8402f03ed5aef42d32184ccafe62706c3908d2b0/.github/cover.png)](https://www.galantis.com/engine)
-
 # Galantis Engine for coding agents
-
-[![License: MIT](https://img.shields.io/badge/license-MIT-143cff)](LICENSE)
 
 [Set up with an agent](https://www.galantis.com/engine/messaging/guides/set-up-with-an-agent) · [Documentation](https://www.galantis.com/engine/docs) · [Get an API key](https://console.engine.galantis.com/sign-up)
 
