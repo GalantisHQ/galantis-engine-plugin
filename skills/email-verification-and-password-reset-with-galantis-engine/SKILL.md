@@ -10,6 +10,25 @@ Galantis Engine sends the message: one call, with `category: 'authentication'`. 
 
 Look first at what the project has. Where a sign-in library makes and checks the codes already, keep it, and give it only the call that sends. The package is `galantis`, for Node.js 22.12 or later. Where the project does not have it, tell the user, and add it only after a yes.
 
+## Next.js with shadcn/ui: finished code first
+
+Does the project have the app router, TypeScript and a `components.json`? Then this code exists already. Tell the user what it adds, and run the line only after a yes:
+
+```bash
+npx --no-install shadcn add GalantisHQ/galantis-engine-blocks/email-sign-in-code
+npx --no-install shadcn add GalantisHQ/galantis-engine-blocks/password-reset
+```
+
+Each one brings its screens, server side, email, Postgres store and Playwright test. Where the package `shadcn` is missing, ask before you add it. Then do what is left:
+
+- The user sets `APP_SECRET`, `EMAIL_FROM` and `GALANTIS_API_KEY`, and `APP_URL` for the reset.
+- Run `schema.sql` in `lib/sign-in-code` or `lib/password-reset`, and choose the Postgres store in `store.ts` there.
+- Sign-in: ask `signedIn()` of `lib/sign-in-code/session.ts` in each page that is not for everybody.
+- Reset: write `hasAccount` and `setPassword` in `lib/password-reset/people.ts` for the accounts of the project.
+- Look at the line with `x-forwarded-for` in `actions.ts`: the limit for each caller holds only where the host sets that header itself.
+
+Build by hand, as below, only what these do not fit: a sign-up, another database, another framework.
+
 ## What to store
 
 Six digits for a sign-up or a sign-in. Never store the code itself, only a hash made with a secret of the server: there are only a million codes, so a plain hash is quickly guessed.
@@ -113,20 +132,21 @@ await galantis.messages.send(
 )
 ```
 
-It goes only to a person who sent START to the WhatsApp number of the project. For anybody else the `status` is `refused`: tell them about another way to sign in, and try no other number. Always build a second way, for email too. In Mocksend its code stands in `asked.body` of the message, and not in `codes`.
+It goes only to a person who sent START to the WhatsApp number of the project. For anybody else the `status` is `refused`: tell them about another way to sign in, and try no other number. Always build a second way, for email too. In Mocksend you are that person: run `npx --no-install mocksend write +32470000000 START` before you ask for the code. It stands in `codes`, as that of an email.
 
 ## Test the whole of it
 
-Use Mocksend, the local inbox: the development package `mocksend`, 0.2.0 or later. Where the project does not have it, ask before you add it. Save this as `codes.test.js`:
+Use Mocksend, the local inbox: the development package `mocksend`, 0.4.0 or later. Where the project does not have it, ask before you add it. Save this as `codes.test.js`:
 
 ```js
 import assert from 'node:assert/strict'
+import { randomUUID } from 'node:crypto'
 import { test } from 'node:test'
 import { connect } from 'mocksend'
 import { checkCode, sendCode } from './codes.js'
 
 async function ask() {
-  const to = `ada+${Date.now()}@example.com`
+  const to = `ada+${randomUUID()}@example.com`
   const { id } = await sendCode(to, 'sign-in')
   const { codes } = await connect().wait({ to })
   return { to, id, code: codes[0] }

@@ -47,18 +47,20 @@ Start a new session after the install, so that your agent sees the skills.
 - "Add a password reset with Galantis Engine."
 - "Tell the customer on WhatsApp that the order left."
 - "Write a test that sends an email to an address that refuses it."
+- "Test that a person who said STOP gets no more order messages."
+- "What does this app still need before it sends to real people?"
 - "This call throws validation_failed. What is wrong?"
 
 ## The skills
 
-- `send-email-and-whatsapp-with-galantis-engine`: the one call that sends, by email or on WhatsApp, and what a message to a real person needs beside it.
-- `email-verification-and-password-reset-with-galantis-engine`: sign-up verification, password resets and sign-in codes. What to store, what never to show, and the tests: a right code, a wrong one, one that ended and one that is used twice.
-- `test-email-and-whatsapp-locally-with-mocksend`: read and answer the messages of your app on your own machine with [Mocksend by Galantis Engine](https://github.com/GalantisHQ/galantis-engine-mocksend), and try a bounce, a spam report or a refusal with recipients that stand for no person.
+- `send-email-and-whatsapp-with-galantis-engine`: the one call that sends, by email or on WhatsApp, and what a message to a real person needs beside it. For Node.js, Python, PHP, Go and Ruby. The mailers of Rails, Laravel, Symfony and Django stay as they are.
+- `email-verification-and-password-reset-with-galantis-engine`: sign-up verification, password resets and sign-in codes. What to store, what never to show, and the tests: a right code, a wrong one, one that ended and one that is used twice. In a Next.js project with shadcn/ui your agent proposes our [finished blocks](https://github.com/GalantisHQ/galantis-engine-blocks) first.
+- `test-email-and-whatsapp-locally-with-mocksend`: read and answer the messages of your app on your own machine with [Mocksend by Galantis Engine](https://github.com/GalantisHQ/galantis-engine-mocksend), and try a STOP, a bounce, a spam report or a refusal. It names the helper for Playwright, Cypress, pytest, PHPUnit and Pest, and lists what your app needs before it sends for real.
 - `fix-galantis-engine-errors`: how to read an error or a refusal, and what to do about each code.
 
 ## What you need
 
-For a first try, nothing. Without an account and without a key, the package `galantis` answers for test recipients such as `delivered@test.galantisemail.com`, and nothing leaves your machine. With the package `mocksend` in your project, your agent can start a Node.js app so that all its messages stay on your machine.
+For a first try, nothing. Without an account and without a key, the package `galantis` answers for test recipients such as `delivered@test.galantisemail.com`, and nothing leaves your machine. With the package `mocksend`, 0.4.0 or later, in your project, your agent can start a Node.js app so that all its messages stay on your machine. An app in another language sends to Mocksend only what you point at it, and the skill says how.
 
 To send to people, you need an account and an API key of [Galantis Engine](https://www.galantis.com/engine). 5,000 messages a month are free, without a card. To send email from your own address, you also need a domain you can add DNS records to. A WhatsApp message that you send first goes only to a person who said yes to it.
 

@@ -6,8 +6,6 @@ license: MIT
 
 # Fix an error
 
-Galantis Engine sends email and WhatsApp messages through one API. The call for an email: `await galantis.messages.send({ to, subject, text })`. On WhatsApp: `await galantis.messages.send({ to, text })`.
-
 ## An error, or a refused message
 
 A call that fails throws a `GalantisError`. A message that is refused throws nothing: the call answers with the `status` `refused` and a `decision`, which a message planned for later does not have yet. Handle both:
@@ -62,17 +60,21 @@ A rule stands in `details` of an error, and a reason in the `decision` of a refu
 - `subject_required`, a rule: the email has `html` alone. Add a `subject`, or a `text` whose first line becomes the subject.
 - `magic_recipient_required`, a rule: a sandbox key sends email to the magic recipients alone. Use one of those in a test.
 - `recipient_suppressed`, a reason: the person opted out of email, the address bounced, or the person reported an email as spam. It holds back every email of the project to this person, also about an order. Nobody in the project can lift an opt-out by the person or a spam report. After a bounce, a member who manages consent can look at the address in the console.
-- `consent_missing`, a reason: the email is marketing, and no yes of this person to marketing by email is on record that counts. A transactional email needs none. Never call an offer `transactional` to get round this.
+- `consent_missing`, a rule or a reason: the email is marketing, and no yes of this person to marketing by email is on record that counts. A transactional email needs none. Never call an offer `transactional` to get round this.
 
 ## What stops a WhatsApp message
 
 - `whatsapp_window_closed`, a reason: a text only answers a person who wrote recently. Send an approved message template to a person who gave an opt-in, or wait until they write.
-- `consent_missing`, a reason: a template needs an opt-in of the person on record.
+- `service_reply_already_answered`, a reason: their last message has its answer. Wait for the next one, or send such a template.
+- `template_unknown`, `template_not_approved` or `category_mismatch`, a rule or a reason: the project has no approved template with this name, language and category. Ask the user which one is right.
+- `consent_missing`, a reason: a template needs an opt-in of the person on record, and a STOP ends it.
 - `recipient_suppressed`, a reason: the person stopped these messages, or the project blocked them.
 
 ## When the person did not agree
 
 After `consent_missing`, `consent_not_confirmed`, `email_consent_for_another_address`, `consent_expired`, `consent_revoked`, `recipient_suppressed` or `recipient_not_accepted`, as the `reason` of a refusal or the `rule` of an error, stop and tell the user. Try no other number of this person and no other address, make no new call, and never record a consent yourself. Only the person gives it: on WhatsApp by sending START to your number, for an email on your sign-up form with that address.
+
+Only in Mocksend are you that person. There, run `npx --no-install mocksend write +32470000000 START`, or `npx --no-install mocksend sign-up ada@example.com`, and make a new call.
 
 ## Send again without sending twice
 

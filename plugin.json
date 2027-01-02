@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "galantis-engine",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Add email and WhatsApp messages to an app with Galantis Engine: sign-up verification, password reset, sign-in codes and order updates. Also tests the messages without reaching a person, and explains an error of the API.",
   "author": {
     "name": "Galantis Engine",
