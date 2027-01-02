@@ -74,8 +74,6 @@ A rule stands in `details` of an error, and a reason in the `decision` of a refu
 
 After `consent_missing`, `consent_not_confirmed`, `email_consent_for_another_address`, `consent_expired`, `consent_revoked`, `recipient_suppressed` or `recipient_not_accepted`, as the `reason` of a refusal or the `rule` of an error, stop and tell the user. Try no other number of this person and no other address, make no new call, and never record a consent yourself. Only the person gives it: on WhatsApp by sending START to your number, for an email on your sign-up form with that address.
 
-Only in Mocksend are you that person. There, run `npx --no-install mocksend write +32470000000 START`, or `npx --no-install mocksend sign-up ada@example.com`, and make a new call.
-
 ## Send again without sending twice
 
 The package makes a call again by itself after a failure that can pass, and the message still goes out once. When it fails all the same with `connection_failed`, `timed_out`, `answer_unreadable`, `too_many_requests`, `service_unavailable` or `internal_error`, make the same call again with the key of the error and change nothing in it:

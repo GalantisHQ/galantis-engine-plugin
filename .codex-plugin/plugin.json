@@ -1,6 +1,6 @@
 {
   "name": "galantis-engine",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Add email and WhatsApp messages to an app with Galantis Engine: sign-up verification, password reset, sign-in codes and order updates. Also tests the messages without reaching a person, and explains an error of the API.",
   "author": {
     "name": "Galantis Engine",
@@ -22,7 +22,6 @@
     "order confirmation",
     "whatsapp",
     "whatsapp api",
-    "mocksend",
     "galantis",
     "galantis engine"
   ],
@@ -30,7 +29,7 @@
   "interface": {
     "displayName": "Galantis Engine",
     "shortDescription": "Send email and WhatsApp",
-    "longDescription": "Galantis Engine sends email and WhatsApp messages through one API. These four skills help you add them to your app: one for the call that sends, one for sign-up verification, password resets and sign-in codes, one for tests on your own machine that reach nobody, and one for what to do about each error.\n\nFor a first try you need no account and no key: the package answers for test recipients by itself. To send to people, you need a Galantis Engine account. To send email from your own address, you need a domain you can add DNS records to.",
+    "longDescription": "Galantis Engine sends email and WhatsApp messages through one API. These four skills help you add them to your app: one for the call that sends, one for sign-up verification, password resets and sign-in codes, one for tests that reach nobody, and one for what to do about each error.\n\nFor a first try you need no account and no key: the package answers for test recipients by itself. To send to people, you need a Galantis Engine account. To send email from your own address, you need a domain you can add DNS records to.",
     "developerName": "DigiFist BV",
     "category": "Developer Tools",
     "capabilities": [],
@@ -39,7 +38,7 @@
     "privacyPolicyURL": "https://www.galantis.com/engine/legal/privacy-policy",
     "termsOfServiceURL": "https://www.galantis.com/engine/legal/terms-of-service",
     "defaultPrompt": [
-      "Add sign-up with email verification to this app, with Galantis Engine, and test it.",
+      "Add sign-up with email verification to this app, with Galantis Engine, and write the tests.",
       "Tell the customer on WhatsApp that the order left, with Galantis Engine.",
       "This call to Galantis Engine throws validation_failed. What is wrong?"
     ],

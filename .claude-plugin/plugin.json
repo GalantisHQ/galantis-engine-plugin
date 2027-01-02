@@ -1,7 +1,7 @@
 {
   "name": "galantis-engine",
   "displayName": "Galantis Engine",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Add email and WhatsApp messages to an app with Galantis Engine: sign-up verification, password reset, sign-in codes and order updates. Also tests the messages without reaching a person, and explains an error of the API.",
   "author": {
     "name": "Galantis Engine",
@@ -22,7 +22,6 @@
     "order confirmation",
     "whatsapp",
     "whatsapp api",
-    "mocksend",
     "galantis",
     "galantis engine"
   ],
